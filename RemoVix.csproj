@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<UseWPF>true</UseWPF>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<ApplicationIcon>Assets\RemoVix.ico</ApplicationIcon>
+		<PublishSingleFile>true</PublishSingleFile>
+		<SelfContained>true</SelfContained>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+		<EmbedAllResources>true</EmbedAllResources>
+	</PropertyGroup>
+	<ItemGroup>
+	  <None Remove="Assets\RemoVix.ico" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Resource Include="Assets\RemoVix.ico" />
+	</ItemGroup>
+</Project>
