@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="RemoVixLogo.jpg" width="540" height="256" alt="RemoVix Logo">
+  <img src="RemoVixLogo.jpg" width="128" height="128" alt="RemoVix Logo">
 </p>
 
 # 🗑️ RemoVix — Windows Software Uninstaller
