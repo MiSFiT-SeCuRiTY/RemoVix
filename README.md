@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" width="128" height="128" alt="RemoVix Logo">
+</p>
+
 # 🗑️ RemoVix — Windows Software Uninstaller
 
 **A lightweight, dark-themed software uninstaller for Windows that prioritizes safety and thoroughness.**
