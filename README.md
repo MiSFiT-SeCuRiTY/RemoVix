@@ -112,5 +112,5 @@ RemoVix/
 ---
 
 <div align="center">
-  <sub>Built with ❤️ using C#, .NET 8, and WPF</sub>
+  <sub>Built with ❤️ using C#, .NET 8, and WPF by Misfit Security</sub>
 </div>
