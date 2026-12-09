@@ -79,13 +79,8 @@ RemoVix/
 │       ├── Helpers/             # Utilities (ProcessHelper, RegistryHelper, FileSystemHelper)
 │       ├── App.xaml             # Application entry + resource dictionaries
 │       └── RemoVix.csproj
-├── tests/
-│   └── RemoVix.Tests/           # Unit & integration tests
 ├── assets/
-│   ├── banner.svg               # Repository banner (this file)
 │   └── icon.ico                 # Application icon
-├── .github/
-│   └── workflows/               # CI/CD pipelines
 ├── LICENSE                      # MIT License
 ├── README.md                    # This file
 └── RemoVix.sln                  # Solution file
